@@ -1,0 +1,12 @@
+{
+  "path": "tunisia/national/caselaw",
+  "name": "Tunisia: case law",
+  "language": "ar",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "tn/national/caselaw",
+  "coverage": "322 published decisions of Tunisia's Cour de cassation, Cours d'appel, Instance provisoire de contrôle de la constitutionnalité des projets de loi and Conseil constitutionnel, one file and one commit each, dated the day of decision",
+  "licence": "ODbL-1.0 (contains information from Juricaf, AHJUCAF)",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
